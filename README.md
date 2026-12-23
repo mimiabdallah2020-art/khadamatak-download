@@ -3,8 +3,9 @@
 تطبيق خدماتك لطلب الصنايعية (كهرباء، سباكة، نجارة، دهانات، تكييفات، حدادة، أجهزة منزلية، بناء وتشطيب).
 
 - الإصدار: 1.0.0
-- آخر APK: من صفحة [Releases](../../releases/tag/apk-latest)
-- الملف: `khadamatak-app-universal.apk` (يعمل على أندرويد 64-bit و32-bit)
+- تحميل مباشر (أسرع): **https://khadamatak.mimiabdallah2020.workers.dev/app-universal.apk** — يعمل على أندرويد 64-bit و32-bit
+- نسخة أخف للأجهزة 64-bit فقط: https://khadamatak.mimiabdallah2020.workers.dev/app.apk
+- نسخة احتياطية: صفحة [Releases](../../releases/tag/apk-latest) — `khadamatak-app-universal.apk`
 
 طريقة التثبيت: نزّل الملف، افتحه، ولو ظهر تحذير «تثبيت من مصدر غير معروف» اسمح بالتثبيت للتطبيق اللي بتستخدمه في التحميل.
 
